@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Builds the Eosono release APK, adds it to this F-Droid repo, re-signs the index and pushes to GitHub Pages.
 set -euo pipefail
-APP=/home/claude/projects/alarm-app
+APP=/home/claude/projects/eosono
 REPO=$(cd "$(dirname "$0")" && pwd)
 export ANDROID_HOME=/home/claude/android-sdk PATH=/home/claude/fdroid-venv/bin:$PATH
 
