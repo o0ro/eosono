@@ -5,7 +5,9 @@ APP=/home/claude/projects/eosono
 REPO=$(cd "$(dirname "$0")" && pwd)
 export ANDROID_HOME=/home/claude/android-sdk PATH=/home/claude/fdroid-venv/bin:$PATH
 
-(cd "$APP" && ./gradlew -q assembleRelease)
+# The machine has 4 GB RAM and no swap: build without daemons and with little heap, or the build gets OOM-killed.
+(cd "$APP" && { ./gradlew --stop >/dev/null 2>&1 || true; }; ./gradlew -q assembleRelease --no-daemon --max-workers=1 \
+  -Dorg.gradle.jvmargs="-Xmx1280m -Dfile.encoding=UTF-8" -Pkotlin.compiler.execution.strategy=in-process)
 APK="$APP/app/build/outputs/apk/release/app-release.apk"
 CODE=$("$ANDROID_HOME/build-tools/37.0.0/aapt2" dump badging "$APK" | sed -nE "s/.*versionCode='([0-9]+)'.*/\1/p" | head -1)
 DEST="$REPO/repo/de.o0ro.eosono_${CODE}.apk"
