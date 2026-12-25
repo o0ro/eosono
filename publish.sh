@@ -13,8 +13,12 @@ CODE=$("$ANDROID_HOME/build-tools/37.0.0/aapt2" dump badging "$APK" | sed -nE "s
 DEST="$REPO/repo/de.o0ro.eosono_${CODE}.apk"
 [ -e "$DEST" ] && { echo "versionCode $CODE is already published - bump appVersion first." >&2; exit 1; }
 cp "$APK" "$DEST"
+for L in en-US de-DE; do
+  [ -e "$REPO/metadata/de.o0ro.eosono/$L/changelogs/$CODE.txt" ] || echo "Note: no $L changelog for $CODE (metadata/de.o0ro.eosono/$L/changelogs/$CODE.txt)." >&2
+done
 
 cd "$REPO"
+python3 make_page.py   # index.html + CHANGELOG.md from the changelogs in metadata/
 fdroid update
 git add -A
 git commit -qm "Publish de.o0ro.eosono versionCode $CODE"
