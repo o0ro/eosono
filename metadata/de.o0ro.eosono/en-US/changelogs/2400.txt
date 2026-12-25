@@ -1,0 +1,3 @@
+• New tabs: world clock, timer and stopwatch
+• New app icon: the red alarm clock from the logo
+• Logo above the alarm list (can be turned off)

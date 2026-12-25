@@ -1,0 +1,4 @@
+• German translation and a language switch
+• Sleep sounds with a sleep timer
+• Four clock widgets with different fonts
+• Voice assistants and other apps can set alarms

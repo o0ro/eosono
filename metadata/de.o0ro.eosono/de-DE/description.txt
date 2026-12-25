@@ -1,0 +1,25 @@
+Eosono ist ein kleiner, ruhiger Wecker. Keine Werbung, kein Tracking und keine Internet-Berechtigung, es verlässt also nichts dein Handy.
+
+Der Name: Eos ist die griechische Göttin der Morgenröte, und „ono“ sagst du, wenn sie dich weckt. Eos + ono: Morgen, oh nein!
+
+<b>Wecken</b>
+<ul>
+<li>Exakte Alarme mit Vollbild-Weckanzeige, auch nach einem Neustart</li>
+<li>Schlummerdauer nach Wahl, oder Handy umdrehen zum Schlummern</li>
+<li>Weck-Licht: der Bildschirm wird vor dem Alarm langsam heller, wie ein Sonnenaufgang</li>
+<li>Freie Tage und Urlaub, an denen deine Wecker still bleiben</li>
+</ul>
+
+<b>Hartnäckige Alarme</b> für Tiefschläfer. Sie hören erst auf, wenn du bewiesen hast, dass du wach bist: rechnen, einen Code rückwärts tippen, Zahlen der Reihe nach antippen, das Handy schütteln oder ein paar Schritte gehen. Leicht, Mittel oder Schwer.
+
+<b>Mehr Uhr</b>
+<ul>
+<li>Weltuhr, Timer und Stoppuhr</li>
+<li>Einschlafgeräusche: Regen, Wellen, Wind, Feuer und sanftes oder tiefes Rauschen, mit Schlaf-Timer</li>
+<li>Widgets: deine nächsten Wecker und vier Uhr-Widgets mit eigener Schrift und Farbe</li>
+<li>Andere Apps und Sprachassistenten können Wecker stellen</li>
+</ul>
+
+<b>Ein Himmel, der dem Tag folgt</b>: Sonnenbogen, Sonnenauf- und -untergang, Mondphase und Berge, die sich mit den Jahreszeiten ändern. Der Standort ist freiwillig und nur grob.
+
+Themes und Vorlagen, auf Deutsch und Englisch. Benötigt Android 13 oder neuer.

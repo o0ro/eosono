@@ -1,0 +1,4 @@
+• Clock widgets: pick any text colour
+• Easier on the battery: animations and the stopwatch draw at most 30 frames per second
+• The alarm editor always shows the alarm's name
+• Settings rebuilt as eight simple pages

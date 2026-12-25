@@ -1,0 +1,3 @@
+• Neue Tabs: Weltuhr, Timer und Stoppuhr
+• Neues App-Icon: der rote Wecker aus dem Logo
+• Logo über der Weckerliste (abschaltbar)

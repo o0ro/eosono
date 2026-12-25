@@ -1,0 +1,25 @@
+Eosono is a small, calm alarm clock. No ads, no tracking and no internet permission, so nothing ever leaves your phone.
+
+The name: Eos is the Greek goddess of the dawn, and "ono" is what you say when she wakes you. Eos + ono: dawn, oh no!
+
+<b>Alarms</b>
+<ul>
+<li>Exact alarms with a full-screen ring screen that survive reboots</li>
+<li>Snooze length of your choice, or flip the phone over to snooze</li>
+<li>Wake-up light: the screen slowly brightens before the alarm, like a sunrise</li>
+<li>Days off and vacations, so your alarms stay quiet</li>
+</ul>
+
+<b>Stubborn alarms</b> for deep sleepers. They only stop once you have proved you are awake: work out sums, type a code backwards, tap numbers in order, shake the phone or walk a few steps. Easy, Medium or Hard.
+
+<b>More clock</b>
+<ul>
+<li>World clock, timer and stopwatch</li>
+<li>Sleep sounds: rain, waves, wind, fire and soft or deep noise, with a sleep timer</li>
+<li>Home screen widgets: your next alarms, and four clock widgets with your own font and colour</li>
+<li>Other apps and voice assistants can set alarms</li>
+</ul>
+
+<b>A sky that follows the day</b>: the sun's arc, sunrise and sunset, the moon phase and mountains that change with the seasons. Location is optional and only coarse.
+
+Themes and presets, in English and German. Needs Android 13 or newer.

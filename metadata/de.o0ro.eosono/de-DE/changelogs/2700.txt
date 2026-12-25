@@ -1,0 +1,4 @@
+• Uhr-Widgets: freie Textfarbe
+• Schont den Akku: Animationen und Stoppuhr zeichnen höchstens 30 Bilder pro Sekunde
+• Der Wecker-Editor zeigt immer den Namen des Weckers
+• Einstellungen neu aufgebaut, als acht einfache Seiten
