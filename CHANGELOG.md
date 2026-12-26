@@ -2,6 +2,11 @@
 
 Eosono, newest first. Also shown in F-Droid and on https://o0ro.github.io/eosono/.
 
+## 0.28 (2026-12-26)
+
+- World clock: search about 65,000 places worldwide, offline (place data from GeoNames, CC BY 4.0)
+- Sleep sounds fade in smoothly instead of in audible steps
+
 ## 0.27 (2026-12-25)
 
 - Clock widgets: pick any text colour
