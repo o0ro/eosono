@@ -1,0 +1,6 @@
+• Schichtpläne: Wecker, die einem wiederkehrenden Rhythmus von Tagen folgen
+• Nickerchen-Kachel in den Schnelleinstellungen: Wecker in 20 Minuten mit einem Tipp
+• Einschlafgeräusche: mehrere Geräusche mischen, jedes mit eigener Lautstärke
+• Uhr-Widgets zeigen den Namen des nächsten Weckers
+• Weltuhr: Schieberegler zum Vergleichen einer anderen Uhrzeit
+• Sichern und Wiederherstellen als Datei, und Umzug aufs neue Handy per QR-Code (die Kamera wird nur zum Scannen genutzt)

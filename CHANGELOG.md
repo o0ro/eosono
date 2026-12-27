@@ -2,6 +2,15 @@
 
 Eosono, newest first. Also shown in F-Droid and on https://o0ro.github.io/eosono/.
 
+## 0.29 (2026-12-27)
+
+- Shift plans: alarms that follow a repeating cycle of days
+- Nap tile in quick settings: an alarm in 20 minutes with one tap
+- Sleep sounds: mix several sounds, each with its own volume
+- Clock widgets show the name of the next alarm
+- World clock: a slider to compare another time of today
+- Backup and restore to a file, and move to a new phone with QR codes (the camera is only used for scanning)
+
 ## 0.28 (2026-12-26)
 
 - World clock: search about 65,000 places worldwide, offline (place data from GeoNames, CC BY 4.0)
