@@ -2,6 +2,13 @@
 
 Eosono, newest first. Also shown in F-Droid and on https://o0ro.github.io/eosono/.
 
+## 0.30 (2026-12-28)
+
+- New sleep sounds: underwater, jungle, city, rain on the window and wind at the window
+- Ringing screen and notification: always the same two buttons, a big Snooze and a small Alarm off
+- Fix: after snoozing, an alarm you don't answer now comes back up to 3 more times instead of ending
+- The wake-up settings page is now called "Rise & shine"
+
 ## 0.29 (2026-12-27)
 
 - Shift plans: alarms that follow a repeating cycle of days

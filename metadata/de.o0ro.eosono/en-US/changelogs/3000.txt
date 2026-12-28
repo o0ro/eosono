@@ -1,0 +1,4 @@
+• New sleep sounds: underwater, jungle, city, rain on the window and wind at the window
+• Ringing screen and notification: always the same two buttons, a big Snooze and a small Alarm off
+• Fix: after snoozing, an alarm you don't answer now comes back up to 3 more times instead of ending
+• The wake-up settings page is now called "Rise & shine"

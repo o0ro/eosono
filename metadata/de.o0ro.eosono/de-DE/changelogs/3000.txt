@@ -1,0 +1,4 @@
+• Neue Einschlafgeräusche: Unterwasser, Dschungel, Stadt, Regen am Fenster und Wind am Fenster
+• Weckanzeige und Benachrichtigung: immer dieselben zwei Knöpfe, groß Snooze und klein Wecker aus
+• Korrektur: nach dem Schlummern kommt ein unbeantworteter Wecker jetzt bis zu 3-mal wieder, statt zu enden
+• Die Einstellungsseite zum Aufwachen heißt jetzt „Raus aus den Federn“
