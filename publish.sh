@@ -23,6 +23,7 @@ done
 
 cd "$REPO"
 python3 make_page.py   # index.html + CHANGELOG.md from the changelogs in metadata/
+python3 sync_builds.py  # Builds + CurrentVersionCode in the metadata, so each version gets its changelog in index-v2
 fdroid update
 git add -A
 git commit -qm "Publish de.o0ro.eosono versionCode $CODE"

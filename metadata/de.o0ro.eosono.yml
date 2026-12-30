@@ -4,3 +4,37 @@ License: Copyright
 AuthorName: o0ro
 WebSite: https://o0ro.github.io/eosono/
 Name: Eosono
+
+Builds:
+  - versionName: '0.22'
+    versionCode: 2200
+
+  - versionName: '0.23'
+    versionCode: 2300
+
+  - versionName: '0.24'
+    versionCode: 2400
+
+  - versionName: '0.25'
+    versionCode: 2500
+
+  - versionName: '0.26'
+    versionCode: 2600
+
+  - versionName: '0.27'
+    versionCode: 2700
+
+  - versionName: '0.28'
+    versionCode: 2800
+
+  - versionName: '0.29'
+    versionCode: 2900
+
+  - versionName: '0.30'
+    versionCode: 3000
+
+  - versionName: '0.31'
+    versionCode: 3100
+
+CurrentVersion: '0.31'
+CurrentVersionCode: 3100
