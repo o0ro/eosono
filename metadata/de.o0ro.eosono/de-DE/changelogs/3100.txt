@@ -1,0 +1,3 @@
+• Die Lautstärketasten ändern die Lautstärke eines klingelnden Weckers nicht mehr, er lässt sich also nicht aus Versehen leiser stellen
+• „Wecker aus“ auf der Weckanzeige muss 2,5 Sekunden gehalten werden
+• Auf dem Sperrbildschirm bietet die Benachrichtigung kein „Wecker aus“ mehr, nur Snooze

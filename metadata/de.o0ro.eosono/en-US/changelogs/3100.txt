@@ -1,0 +1,3 @@
+• The volume buttons no longer change the volume of a ringing alarm, so it can't be silenced by accident
+• "Alarm off" on the ringing screen has to be held for 2.5 seconds
+• On the lock screen the notification offers no "Alarm off", only snooze

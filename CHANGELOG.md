@@ -2,6 +2,12 @@
 
 Eosono, newest first. Also shown in F-Droid and on https://o0ro.github.io/eosono/.
 
+## 0.31 (2026-12-30)
+
+- The volume buttons no longer change the volume of a ringing alarm, so it can't be silenced by accident
+- "Alarm off" on the ringing screen has to be held for 2.5 seconds
+- On the lock screen the notification offers no "Alarm off", only snooze
+
 ## 0.30 (2026-12-28)
 
 - New sleep sounds: underwater, jungle, city, rain on the window and wind at the window
